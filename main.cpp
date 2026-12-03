@@ -31,18 +31,37 @@ void sum_evens() {
     (void)acc;
 }
 
+void digit_count() {
+    int n = 1234567;
+    int digits = 0;
+    while (n > 0) { digits += 1; n /= 10; }
+    (void)digits;
+}
+
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
 extern "C" int eager_quartz();
-extern "C" void serene_canyon();
-extern "C" void eager_prism();
-extern "C" void calm_maple();
+extern "C" void bright_thorn();
+extern "C" void serene_beacon();
 
 int main() {
     count_spaces();
     product_range();
     collect_triples();
     sum_evens();
-    serene_canyon();
-    eager_prism();
-    calm_maple();
+    digit_count();
+    least_multiple();
+    bright_thorn();
+    serene_beacon();
     return eager_quartz();
 }
